@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "courses": "Kurse",
+    "tutoring": "Nachhilfe",
+    "packages": "Pakete",
+    "about": "Über uns",
+    "ecology": "Ökologie",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "cta": "Anmelden"
+  },
+  "hero": {
+    "title": "Lerne. Arbeite. Verändere die Welt.",
+    "subtitle": "DeutschIT Academy ist eine innovative Online-Schule, in der Technologie, Bildung und Umweltschutz sich zu einem Ziel vereinen: Menschen und dem Planeten zu helfen.",
+    "cta": "Lernen beginnen"
+  },
+  "about": {
+    "title": "Wir schaffen Fachkräfte der nächsten Generation",
+    "description": "Unsere Akademie unterrichtet gefragte IT-Bereiche und Sprachen, die den Weg zur Arbeit in Europa öffnen. Jeder Student erhält Praxis in deutschen Unternehmen und Mentor-Unterstützung. Wir verbinden Bildung und nachhaltige Entwicklung.",
+    "cta": "Kurse ansehen"
+  },
+  "features": {
+    "title": "Warum uns wählen",
+    "education": {
+      "title": "Bildung mit Praxis",
+      "description": "Jeder Kurs umfasst echte Projekte und Mentor-Unterstützung"
+    },
+    "europe": {
+      "title": "Arbeit in der EU",
+      "description": "Wir bereiten Fachkräfte vor, die in Deutschland und der Schweiz gefragt sind"
+    },
+    "innovation": {
+      "title": "Innovation und Nachhaltigkeit",
+      "description": "Wir lehren, Technologie zum Nutzen von Gesellschaft und Ökologie einzusetzen"
+    },
+    "career": {
+      "title": "Karriere und Praktika",
+      "description": "Nach dem Kurs — Praxis in Partnerunternehmen MPD / MaierTech"
+    },
+    "mentors": {
+      "title": "Mentoren aus Europa",
+      "description": "Lehrer aus Deutschland, der Schweiz, Polen und der Ukraine"
+    }
+  },
+  "directions": {
+    "title": "Wähle deinen Weg",
+    "it": "IT-Kurse",
+    "languages": "Sprachen",
+    "tutoring": "Tutor 1-zu-1"
+  },
+  "ecology": {
+    "title": "Bildung für die Zukunft des Planeten",
+    "description": "Ein Teil des Gewinns der DeutschIT Academy fließt in MPD Group-Projekte: Lemon Energy (Solaranlagen) und EnergyChain (Blockchain für saubere Energie). Wir glauben, dass Technologie und Natur zusammenarbeiten sollten.",
+    "cta": "Mehr über unsere grünen Projekte erfahren"
+  },
+  "partners": {
+    "title": "Unsere Partner und Unternehmen, in denen unsere Studenten Praktika absolvieren"
+  },
+  "testimonials": {
+    "title": "Echte Erfolgsgeschichten"
+  },
+  "cta": {
+    "title": "Bereit, deinen Weg in eine europäische Zukunft zu beginnen?",
+    "name": "Name",
+    "email": "E-Mail",
+    "direction": "Lernrichtung",
+    "submit": "Beratung erhalten"
+  }
+}
+

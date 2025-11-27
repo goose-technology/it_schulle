@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "tutoring": "Tutoring",
+    "packages": "Packages",
+    "about": "About",
+    "ecology": "Ecology",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cta": "Sign Up"
+  },
+  "hero": {
+    "title": "Learn. Work. Change the world.",
+    "subtitle": "DeutschIT Academy is an innovative online school where technology, education, and environmental care unite in one goal: to help people and the planet.",
+    "cta": "Start Learning"
+  },
+  "about": {
+    "title": "We create next-generation professionals",
+    "description": "Our academy teaches in-demand IT fields and languages that open the path to work in Europe. Every student gets practice in German companies and mentor support. We combine education and sustainable development.",
+    "cta": "View Courses"
+  },
+  "features": {
+    "title": "Why choose us",
+    "education": {
+      "title": "Education with practice",
+      "description": "Every course includes real projects and mentor support"
+    },
+    "europe": {
+      "title": "Work in EU",
+      "description": "We prepare specialists in demand in Germany and Switzerland"
+    },
+    "innovation": {
+      "title": "Innovation and sustainability",
+      "description": "We teach using technology for the benefit of society and ecology"
+    },
+    "career": {
+      "title": "Career and internships",
+      "description": "After the course — practice in partner companies MPD / MaierTech"
+    },
+    "mentors": {
+      "title": "Mentors from Europe",
+      "description": "Teachers from Germany, Switzerland, Poland and Ukraine"
+    }
+  },
+  "directions": {
+    "title": "Choose your path",
+    "it": "IT Courses",
+    "languages": "Languages",
+    "tutoring": "Tutor 1-on-1"
+  },
+  "ecology": {
+    "title": "Education for the future of the planet",
+    "description": "Part of DeutschIT Academy's profit goes to MPD Group projects: Lemon Energy (solar installations) and EnergyChain (clean energy blockchain). We believe technology and nature should work together.",
+    "cta": "Learn more about our green projects"
+  },
+  "partners": {
+    "title": "Our partners and companies where our students do internships"
+  },
+  "testimonials": {
+    "title": "Real success stories"
+  },
+  "cta": {
+    "title": "Ready to start your path to a European future?",
+    "name": "Name",
+    "email": "Email",
+    "direction": "Learning direction",
+    "submit": "Get consultation"
+  }
+}
+

@@ -1,36 +1,141 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DeutschIT Academy Website
 
-## Getting Started
+Современный мультиязычный сайт для IT-школы на Next.js 16 с TypeScript и Tailwind CSS.
 
-First, run the development server:
+## 🚀 Технологии
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Next.js 16** (App Router)
+- **TypeScript** (strict mode)
+- **Tailwind CSS v4**
+- **shadcn/ui** - компоненты UI
+- **Framer Motion** - анимации
+- **next-intl** - мультиязычность (RU, EN, DE)
+- **Lucide React** - иконки
+
+## 📁 Структура проекта
+
+```
+website/
+├── app/
+│   ├── [locale]/          # Локализованные страницы
+│   │   ├── page.tsx       # Главная
+│   │   ├── courses/       # Курсы
+│   │   ├── languages/     # Языковые курсы
+│   │   ├── tutoring/      # Репетиторство
+│   │   ├── packages/      # Пакеты
+│   │   ├── about/         # О нас
+│   │   ├── ecology/       # Экология
+│   │   ├── blog/          # Блог
+│   │   └── contact/       # Контакты
+│   └── layout.tsx         # Root layout
+├── components/
+│   ├── layout/            # Navigation, Footer
+│   ├── sections/          # Секции главной страницы
+│   └── ui/                # UI компоненты (shadcn)
+├── i18n/                  # Конфигурация i18n
+├── messages/              # Переводы (ru.json, en.json, de.json)
+└── lib/                   # Утилиты
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌍 Мультиязычность
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Сайт поддерживает 3 языка:
+- 🇷🇺 Русский (ru) - по умолчанию
+- 🇬🇧 Английский (en)
+- 🇩🇪 Немецкий (de)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+URL структура: `/{locale}/{page}`
 
-## Learn More
+## 🎨 Дизайн
 
-To learn more about Next.js, take a look at the following resources:
+- **Mobile First** подход
+- Адаптивный дизайн (320px - 1920px+)
+- Современная цветовая палитра
+- Плавные анимации
+- Оптимизированные изображения
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Установка и запуск
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+# Установка зависимостей
+npm install
 
-## Deploy on Vercel
+# Запуск dev сервера
+npm run dev
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Сборка для production
+npm run build
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Запуск production сервера
+npm start
+```
+
+## 📄 Страницы
+
+- `/` - Главная страница
+- `/courses` - IT курсы
+- `/languages` - Языковые курсы
+- `/tutoring` - Репетиторство 1-на-1
+- `/packages` - Пакеты обучения
+- `/about` - О нас
+- `/ecology` - Экологическая миссия
+- `/blog` - Блог
+- `/contact` - Контакты
+
+## 🎯 Особенности
+
+- ✅ SSR/SSG для лучшей производительности
+- ✅ SEO оптимизация
+- ✅ Accessibility (ARIA атрибуты)
+- ✅ Оптимизированные изображения
+- ✅ Lazy loading
+- ✅ Smooth scroll
+- ✅ Sticky navigation
+- ✅ Mobile menu с анимацией
+
+## 📱 Адаптивность
+
+- **Mobile**: 320px - 767px
+- **Tablet**: 768px - 1023px
+- **Desktop**: 1024px+
+
+## 🔧 Разработка
+
+Проект использует:
+- TypeScript strict mode
+- ESLint для проверки кода
+- Tailwind CSS для стилей
+- Framer Motion для анимаций
+
+## 📝 Добавление переводов
+
+Переводы находятся в `messages/{locale}.json`. Для добавления нового перевода:
+
+1. Добавьте ключ в `messages/ru.json`
+2. Добавьте перевод в `messages/en.json` и `messages/de.json`
+3. Используйте `useTranslations('key')` в компонентах
+
+## 🚀 Деплой
+
+Проект готов к деплою на Vercel:
+
+```bash
+vercel
+```
+
+Или через GitHub:
+1. Push в репозиторий
+2. Подключите проект в Vercel
+3. Автоматический деплой при каждом push
+
+## 📊 Производительность
+
+- Core Web Vitals оптимизированы
+- Code splitting
+- Image optimization
+- Font optimization
+- CSS optimization
+
+## 🎓 Обучение
+
+Сайт создан для DeutschIT Academy - IT-школы с практикой в Германии и Швейцарии.

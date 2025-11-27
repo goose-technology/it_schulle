@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "courses": "Kursy",
+    "tutoring": "Korepetycje",
+    "packages": "Pakiety",
+    "about": "O nas",
+    "ecology": "Ekologia",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "cta": "Zapisz się"
+  },
+  "hero": {
+    "title": "Ucz się. Pracuj. Zmieniaj świat.",
+    "subtitle": "DeutschIT Academy to innowacyjna szkoła online, gdzie technologia, edukacja i troska o środowisko łączą się w jeden cel: pomóc ludziom i planecie.",
+    "cta": "Rozpocznij naukę"
+  },
+  "about": {
+    "title": "Tworzymy specjalistów nowej generacji",
+    "description": "Nasza akademia uczy poszukiwanych kierunków IT oraz języków, które otwierają drogę do pracy w Europie. Każdy student otrzymuje praktykę w niemieckich firmach i wsparcie mentorów. Łączymy edukację i zrównoważony rozwój.",
+    "cta": "Zobacz kursy"
+  },
+  "features": {
+    "title": "Dlaczego nas wybierają",
+    "education": {
+      "title": "Edukacja z praktyką",
+      "description": "Każdy kurs obejmuje prawdziwe projekty i wsparcie mentora"
+    },
+    "europe": {
+      "title": "Praca w UE",
+      "description": "Przygotowujemy specjalistów poszukiwanych w Niemczech i Szwajcarii"
+    },
+    "innovation": {
+      "title": "Innowacje i zrównoważony rozwój",
+      "description": "Uczymy wykorzystywać technologie dla dobra społeczeństwa i ekologii"
+    },
+    "career": {
+      "title": "Kariera i staże",
+      "description": "Po kursie — praktyka w firmach partnerskich MPD / MaierTech"
+    },
+    "mentors": {
+      "title": "Mentorzy z Europy",
+      "description": "Nauczyciele z Niemiec, Szwajcarii, Polski i Ukrainy"
+    }
+  },
+  "directions": {
+    "title": "Wybierz swoją ścieżkę",
+    "it": "Kursy IT",
+    "languages": "Języki",
+    "tutoring": "Korepetytor 1-na-1"
+  },
+  "ecology": {
+    "title": "Edukacja dla przyszłości planety",
+    "description": "Część zysków DeutschIT Academy trafia do projektów MPD Group: Lemon Energy (instalacje słoneczne) i EnergyChain (blockchain czystej energii). Wierzymy, że technologia i natura powinny współpracować.",
+    "cta": "Dowiedz się więcej o naszych zielonych projektach"
+  },
+  "partners": {
+    "title": "Nasi partnerzy i firmy, w których nasi studenci odbywają praktyki"
+  },
+  "testimonials": {
+    "title": "Prawdziwe historie sukcesu"
+  },
+  "cta": {
+    "title": "Gotowy rozpocząć drogę do europejskiej przyszłości?",
+    "name": "Imię",
+    "email": "Email",
+    "direction": "Kierunek nauki",
+    "submit": "Otrzymaj konsultację"
+  }
+}
+

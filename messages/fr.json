@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "courses": "Cours",
+    "tutoring": "Tutorat",
+    "packages": "Forfaits",
+    "about": "À propos",
+    "ecology": "Écologie",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cta": "S'inscrire"
+  },
+  "hero": {
+    "title": "Apprends. Travaille. Change le monde.",
+    "subtitle": "DeutschIT Academy est une école en ligne innovante où la technologie, l'éducation et le souci de l'environnement s'unissent dans un objectif : aider les gens et la planète.",
+    "cta": "Commencer l'apprentissage"
+  },
+  "about": {
+    "title": "Nous créons des professionnels de nouvelle génération",
+    "description": "Notre académie enseigne des domaines IT recherchés ainsi que des langues qui ouvrent la voie au travail en Europe. Chaque étudiant bénéficie d'une pratique dans des entreprises allemandes et du soutien de mentors. Nous combinons éducation et développement durable.",
+    "cta": "Voir les cours"
+  },
+  "features": {
+    "title": "Pourquoi nous choisir",
+    "education": {
+      "title": "Éducation avec pratique",
+      "description": "Chaque cours comprend des projets réels et un soutien de mentor"
+    },
+    "europe": {
+      "title": "Travail dans l'UE",
+      "description": "Nous préparons des spécialistes recherchés en Allemagne et en Suisse"
+    },
+    "innovation": {
+      "title": "Innovation et durabilité",
+      "description": "Nous enseignons à utiliser la technologie au profit de la société et de l'écologie"
+    },
+    "career": {
+      "title": "Carrière et stages",
+      "description": "Après le cours — pratique dans les entreprises partenaires MPD / MaierTech"
+    },
+    "mentors": {
+      "title": "Mentors d'Europe",
+      "description": "Enseignants d'Allemagne, de Suisse, de Pologne et d'Ukraine"
+    }
+  },
+  "directions": {
+    "title": "Choisis ton chemin",
+    "it": "Cours IT",
+    "languages": "Langues",
+    "tutoring": "Tuteur 1-à-1"
+  },
+  "ecology": {
+    "title": "Éducation pour l'avenir de la planète",
+    "description": "Une partie des bénéfices de DeutschIT Academy va aux projets MPD Group : Lemon Energy (installations solaires) et EnergyChain (blockchain d'énergie propre). Nous croyons que la technologie et la nature doivent travailler ensemble.",
+    "cta": "En savoir plus sur nos projets verts"
+  },
+  "partners": {
+    "title": "Nos partenaires et entreprises où nos étudiants font des stages"
+  },
+  "testimonials": {
+    "title": "Vraies histoires de succès"
+  },
+  "cta": {
+    "title": "Prêt à commencer ton chemin vers un avenir européen ?",
+    "name": "Nom",
+    "email": "Email",
+    "direction": "Direction d'apprentissage",
+    "submit": "Obtenir une consultation"
+  }
+}
+
